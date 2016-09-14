@@ -1,4 +1,5 @@
-![Home](https://cloud.githubusercontent.com/assets/17723411/18519315/cc7cbb22-7aa3-11e6-8912-82e1a0787a1d.png) | SPSWakeUp is a PowerShell script tool to warm up all site collection in your SharePoint environment. It's compatible with all supported versions for SharePoint (2010, 2013 and 2016).
+![Home](https://cloud.githubusercontent.com/assets/17723411/18519315/cc7cbb22-7aa3-11e6-8912-82e1a0787a1d.png)
+SPSWakeUp is a PowerShell script tool to warm up all site collection in your SharePoint environment. It's compatible with all supported versions for SharePoint (2010, 2013 and 2016).
 
 # Key Features
 
