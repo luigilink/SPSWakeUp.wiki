@@ -10,12 +10,12 @@
 * Central Administration can be include or exclude with xml input file
 * Add or/and remove urls from warm-up with xml input file
 * Configure automatically prerequisites :
-** Disable IE ESC,
-** Disable LoopBackCheck : Secure or Less Secure
-** Add Web application Urls in HOSTS file,
-** Add Web Application Urls in Internet Options Security,
-** Add User Account in User Policy for Each Web Application,
-** Clear Cache Internet Explorer.
+ * Disable IE ESC,
+ * Disable LoopBackCheck : Secure or Less Secure
+ * Add Web application Urls in HOSTS file,
+ * Add Web Application Urls in Internet Options Security,
+ * Add User Account in User Policy for Each Web Application,
+ * Clear Cache Internet Explorer.
 * Email notifications : SMTP settings are in xml input file
 * Logging:
 * Log script results in log file,
