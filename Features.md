@@ -10,7 +10,9 @@
 * Central Administration can be include or exclude with xml input file
 * Add or/and remove urls from warm-up with xml input file
 * Configure automatically prerequisites :
-* * Disable IE ESC,
+* 
+***
+Disable IE ESC,
 * * Disable LoopBackCheck : Secure or Less Secure
 * * Add Web application Urls in HOSTS file,
 * * Add Web Application Urls in Internet Options Security,
