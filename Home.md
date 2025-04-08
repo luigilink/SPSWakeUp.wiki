@@ -1,17 +1,21 @@
-![Home](https://cloud.githubusercontent.com/assets/17723411/18519315/cc7cbb22-7aa3-11e6-8912-82e1a0787a1d.png)
-SPSWakeUp is a PowerShell script tool to warm up all site collection in your SharePoint environment. It's compatible with all supported versions for SharePoint (2010, 2013 and 2016).
+# SPSWakeUp - SharePoint Trust Farm Tool
 
-# Key Features
+SPSWakeUp is a PowerShell script tool to warm up all site collection in your SharePoint environment.
 
-* **Multiple authentication providers** => Works with Integrated windows and Forms Based Authentication
-* **Multi-Threading** for better performance => Execution time can be divide per 4 (depends of CPU Number)
-* Better performance with **output-cache** for Publishing Site
-* **HSNC** Host Named Site Collection
-* Disable Loop Back Check - Secure Mode (backconnectionhostnames)
-* **Automatic Installation** in Task Scheduler
+## Key Features
 
-Use Internet Explorer to download JS, CSS and Pictures files, Log script results in rtf file, Email nofications, Configure automatically prerequisites for a best warm-up, possibility to add or remove custom url, etc ... 
+- **Multiple authentication providers** => Works with Integrated windows and Forms Based Authentication
+- **Multi-Threading** for better performance => Execution time can be divide per 4 (depends of CPU Number)
+- Better performance with **output-cache** for Publishing Site
+- **HSNC** Host Named Site Collection
+- Disable Loop Back Check - Secure Mode (backconnectionhostnames)
+- **Automatic Installation** in Task Scheduler
+
+Use WebRequest from System.Net.HttpWebRequest to download JS, CSS and Pictures files, Log script results in log file, Email nofications, Configure automatically prerequisites for a best warm-up.
 
 This current version supports FBA and Windows Authentication (Claims, NTLM and Kerberos).
 
-For more details of available features [Click here!](https://github.com/luigilink/spswakeup/wiki/Features)
+For details on usage, configuration, and parameters, explore the links below:
+
+- [Getting Started](./Getting-Started)
+- [Usage](./Usage)
