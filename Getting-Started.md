@@ -22,7 +22,7 @@ Install-Script -Name SPSWakeUP -Verbose
 Run the script with the following command:
 
 ```powershell
-.\SPSWakeUp.ps1 -Install -InstallAccount (Get-Credential)
+.\SPSWakeUp.ps1 -Action Install -InstallAccount (Get-Credential)
 ```
 
 ## Next Step
